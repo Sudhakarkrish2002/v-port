@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import vigneshwaranPhoto from '../assets/vigneshwaran-photo.PNG';
 
 const Hero = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -75,8 +76,12 @@ const Hero = () => {
           {/* Magnetic Pull Avatar */}
           <div className={`mb-12 flex justify-center ${animationStep >= 1 ? 'animate-magnetic-pull' : 'opacity-0'}`}>
             <div className="relative group">
-              <div className="w-32 h-32 md:w-40 md:h-40 rounded-full bg-gradient-to-br from-primary-900 to-primary-700 flex items-center justify-center shadow-2xl hover-lift">
-                <span className="text-4xl md:text-5xl font-bold text-white font-display">V</span>
+              <div className="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden shadow-2xl hover-lift">
+                <img 
+                  src={vigneshwaranPhoto} 
+                  alt="Vigneshwaran" 
+                  className="w-full h-full object-cover"
+                />
               </div>
               <div className="absolute -inset-1 bg-gradient-to-r from-accent-500 to-accent-600 rounded-full opacity-0 group-hover:opacity-20 transition-opacity duration-500 blur-sm" />
             </div>
@@ -99,11 +104,11 @@ const Hero = () => {
           {/* Elastic Bounce Title */}
           <div className={`mb-12 ${animationStep >= 4 ? 'animate-elastic-bounce' : 'opacity-0'}`}>
             <h2 className="text-2xl md:text-3xl lg:text-4xl font-medium text-primary-700 mb-6">
-              UI/UX Developer
+              UI/UX Designer
             </h2>
             <p className="text-lg md:text-xl text-primary-600 max-w-2xl mx-auto leading-relaxed font-light">
-              Crafting digital experiences that are both beautiful and functional, 
-              with a focus on simplicity and user-centered design.
+              Creating intuitive and beautiful user experiences that engage and delight users, 
+              with a focus on user-centered design and visual storytelling.
             </p>
           </div>
 

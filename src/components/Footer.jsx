@@ -32,7 +32,7 @@ const Footer = () => {
           <div className="lg:col-span-2">
             <h3 className="text-2xl font-bold mb-4">Vigneshwaran</h3>
             <p className="text-gray-300 mb-6 max-w-md leading-relaxed">
-              UI/UX Designer and Full Stack Developer creating meaningful digital experiences that connect, engage, and inspire.
+              UI/UX Designer creating meaningful digital experiences that connect, engage, and inspire through thoughtful design.
             </p>
             <div className="flex space-x-4">
               {socialLinks.map((social) => (

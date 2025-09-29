@@ -31,13 +31,13 @@ const About = () => {
     { number: "3+", label: "Years of Experience" },
     { number: "25+", label: "Completed Projects" },
     { number: "15+", label: "Happy Clients" },
-    { number: "5+", label: "Technologies Mastered" }
+    { number: "5+", label: "Design Tools Mastered" }
   ];
 
   const skills = [
-    "UI/UX Design", "React.js", "Node.js", "MongoDB", 
-    "Figma", "Adobe XD", "JavaScript", "TypeScript",
-    "Express.js", "Tailwind CSS", "Git", "AWS"
+    "UI/UX Design", "Figma", "Adobe XD", "Sketch", 
+    "Prototyping", "User Research", "Wireframing", "Visual Design",
+    "Interaction Design", "Design Systems", "Usability Testing", "Brand Identity"
   ];
 
   return (
@@ -49,7 +49,7 @@ const About = () => {
             About me
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            I'm Vigneshwaran, a UI/UX Designer and Full Stack Developer with a strong focus on user-centric design, interaction thinking, and visual clarity.
+            I'm Vigneshwaran, a UI/UX Designer with a strong focus on user-centric design, interaction thinking, and visual clarity.
           </p>
         </div>
 
@@ -62,10 +62,10 @@ const About = () => {
                 My Story
               </h3>
               <p className="text-gray-600 leading-relaxed mb-4">
-                With over 3 years of experience in the digital design and development space, I've had the privilege of working with startups and established companies to create meaningful digital experiences.
+                With over 3 years of experience in the digital design space, I've had the privilege of working with startups and established companies to create meaningful digital experiences.
               </p>
               <p className="text-gray-600 leading-relaxed">
-                My approach combines technical expertise with creative vision, ensuring that every project not only looks great but also functions flawlessly and provides exceptional user experiences.
+                My approach combines design expertise with creative vision, ensuring that every project not only looks great but also provides exceptional user experiences through thoughtful design.
               </p>
             </div>
 

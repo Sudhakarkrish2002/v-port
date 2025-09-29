@@ -6,19 +6,19 @@ const FAQ = () => {
   const faqs = [
     {
       question: "What services do you offer?",
-      answer: "I offer comprehensive UI/UX design, web development, and full-stack solutions. This includes wireframing, prototyping, user interface design, frontend and backend development, database design, and complete application deployment."
+      answer: "I offer comprehensive UI/UX design services including wireframing, prototyping, user interface design, user research, usability testing, brand identity design, and design system creation."
     },
     {
       question: "How does the design process work?",
-      answer: "My design process follows a user-centered approach: 1) Discovery and research, 2) Wireframing and prototyping, 3) Design and iteration, 4) Development and testing, 5) Launch and optimization. Each phase includes client feedback and collaboration."
+      answer: "My design process follows a user-centered approach: 1) Discovery and research, 2) Wireframing and prototyping, 3) Visual design and iteration, 4) Usability testing and refinement, 5) Final delivery and handoff. Each phase includes client feedback and collaboration."
     },
     {
       question: "How long does a project usually take?",
-      answer: "Project timelines vary based on complexity. Simple websites typically take 2-4 weeks, while complex applications can take 2-6 months. I provide detailed timelines during our initial consultation and keep you updated throughout the process."
+      answer: "Project timelines vary based on complexity. Simple UI designs typically take 1-2 weeks, while comprehensive design systems can take 4-8 weeks. I provide detailed timelines during our initial consultation and keep you updated throughout the process."
     },
     {
       question: "What do I need to provide before starting a project?",
-      answer: "I'll need your project requirements, brand guidelines (if any), content, images, and any existing assets. I'll also need access to your domain and hosting accounts for deployment. Don't worry if you don't have everything - I can help guide you through the process."
+      answer: "I'll need your project requirements, brand guidelines (if any), content, images, and any existing assets. I'll also need access to your current website or app for research purposes. Don't worry if you don't have everything - I can help guide you through the process."
     },
     {
       question: "Do you offer revisions?",
@@ -43,7 +43,7 @@ const FAQ = () => {
             Frequently Asked Questions
           </h2>
           <p className="text-xl text-gray-600 leading-relaxed">
-            Here are answers to some of the most common questions I receive as a freelance designer and developer. If you don't see your question here, feel free to reach out—I'm happy to help!
+            Here are answers to some of the most common questions I receive as a freelance UI/UX designer. If you don't see your question here, feel free to reach out—I'm happy to help!
           </p>
         </div>
 

@@ -28,11 +28,11 @@ const Projects = () => {
     {
       id: 1,
       title: "E-Commerce Platform",
-      description: "A full-stack e-commerce solution with modern UI/UX design and seamless user experience.",
-      category: "Full Stack Development",
+      description: "A comprehensive e-commerce platform with modern UI/UX design and seamless user experience.",
+      category: "UI/UX Design",
       image: "🛒",
-      technologies: ["React", "Node.js", "MongoDB", "Stripe"],
-      features: ["User Authentication", "Payment Integration", "Admin Dashboard", "Responsive Design"]
+      technologies: ["Figma", "Adobe XD", "Prototyping", "User Research"],
+      features: ["User Journey Mapping", "Wireframing", "Visual Design", "Usability Testing"]
     },
     {
       id: 2,
@@ -64,24 +64,24 @@ const Projects = () => {
     {
       id: 5,
       title: "Learning Management System",
-      description: "An educational platform with course management, student tracking, and interactive content.",
-      category: "Full Stack Development",
+      description: "An educational platform with intuitive course management and engaging user interface design.",
+      category: "UI/UX Design",
       image: "🎓",
-      technologies: ["Vue.js", "Express.js", "PostgreSQL", "AWS"],
-      features: ["Course Creation", "Student Progress", "Video Streaming", "Assessment Tools"]
+      technologies: ["Figma", "Sketch", "Prototyping", "User Testing"],
+      features: ["Information Architecture", "Course Flow Design", "Interactive Prototypes", "Accessibility Design"]
     },
     {
       id: 6,
       title: "Restaurant Booking App",
-      description: "A restaurant reservation system with table management and customer reviews.",
-      category: "Web Development",
+      description: "A restaurant reservation system with intuitive table management and user-friendly interface.",
+      category: "UI/UX Design",
       image: "🍽️",
-      technologies: ["React", "Node.js", "MongoDB", "Socket.io"],
-      features: ["Table Booking", "Menu Display", "Customer Reviews", "Real-time Updates"]
+      technologies: ["Figma", "Adobe XD", "User Research", "Prototyping"],
+      features: ["User Flow Design", "Booking Interface", "Menu Visualization", "Review System Design"]
     }
   ];
 
-  const categories = ["All", "UI/UX Design", "Web Development", "Full Stack Development", "Web Design"];
+  const categories = ["All", "UI/UX Design", "Brand Identity", "Web Design", "Mobile Design"];
 
   return (
     <section id="projects" className="py-24 bg-white">

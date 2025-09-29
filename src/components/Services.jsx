@@ -39,25 +39,25 @@ const Services = () => {
     },
     {
       id: 2,
-      title: "Web Development",
-      description: "Building responsive and performant web applications using modern technologies.",
+      title: "Brand Identity Design",
+      description: "Creating cohesive brand identities that tell your story and connect with your audience.",
       features: [
-        "Frontend development with React & Vue",
-        "Backend development with Node.js & Express",
-        "Database design and optimization",
-        "API development and integration"
+        "Logo design and brand guidelines",
+        "Visual identity systems",
+        "Brand strategy and positioning",
+        "Marketing collateral design"
       ],
       icon: "02"
     },
     {
       id: 3,
-      title: "Full Stack Solutions",
-      description: "End-to-end development solutions from concept to deployment.",
+      title: "Design Consultation",
+      description: "Strategic design guidance to help you make informed decisions about your digital presence.",
       features: [
-        "Complete application architecture",
-        "Cloud deployment and DevOps",
-        "Performance optimization",
-        "Maintenance and support"
+        "Design strategy and planning",
+        "User experience audits",
+        "Design system creation",
+        "Team training and workshops"
       ],
       icon: "03"
     }
@@ -72,7 +72,7 @@ const Services = () => {
             What I can do
           </h2>
           <p className="text-xl text-primary-600 max-w-2xl mx-auto leading-relaxed font-light">
-            As a digital designer and developer, I craft experiences that connect deeply and spark creativity.
+            As a digital designer, I craft experiences that connect deeply and spark creativity through thoughtful design.
           </p>
         </div>
 

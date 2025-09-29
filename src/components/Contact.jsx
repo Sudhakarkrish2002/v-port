@@ -33,10 +33,10 @@ const Contact = () => {
   }, []);
 
   const services = [
+    'UI/UX Design',
+    'Brand Identity',
     'Web Design',
-    'UI/UX',
-    'Full Stack Development',
-    'Consultation'
+    'Design Consultation'
   ];
 
   const handleChange = (e) => {
