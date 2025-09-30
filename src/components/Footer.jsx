@@ -71,7 +71,7 @@ const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-center">
                 <span className="text-lightBlue-400 mr-2">✉️</span>
-                <span className="text-gray-300">vigneshwaran@example.com</span>
+                <span className="text-gray-300">er.vigneshwaran56@gmail.com</span>
               </div>
               <div className="flex items-center">
                 <span className="text-lightBlue-400 mr-2">📞</span>

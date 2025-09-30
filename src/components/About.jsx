@@ -88,7 +88,7 @@ const About = () => {
                   </div>
                   <div>
                     <p className="text-sm text-gray-500">Email</p>
-                    <p className="text-gray-900 font-semibold">vigneshwaran@example.com</p>
+                    <p className="text-gray-900 font-semibold">er.vigneshwaran56@gmail.com</p>
                   </div>
                 </div>
               </div>
