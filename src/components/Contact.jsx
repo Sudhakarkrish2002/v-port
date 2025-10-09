@@ -226,7 +226,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h4 className="text-lg font-semibold text-primary-900 mb-1">Call Today</h4>
-                    <p className="text-primary-600">+91 9876543210</p>
+                    <p className="text-primary-600">+91 86676 81040</p>
                     <p className="text-sm text-primary-500">Mon-Fri, 9AM-6PM IST</p>
                   </div>
                 </div>

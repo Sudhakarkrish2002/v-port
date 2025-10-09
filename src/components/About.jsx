@@ -79,7 +79,7 @@ const About = () => {
                   </div>
                   <div>
                     <p className="text-sm text-gray-500">Call Today</p>
-                    <p className="text-gray-900 font-semibold">+91 9876543210</p>
+                    <p className="text-gray-900 font-semibold">+91 86676 81040</p>
                   </div>
                 </div>
                 <div className="flex items-center">
